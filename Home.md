@@ -1,5 +1,5 @@
-Welcome to the PHISA wiki!
-Plant and Habitat, Information Status and Alarms
+Welcome to the PHISA wiki!  
+**P**lant and **H**abitat, **I**nformation **S**tatus and **A**larms
 
 ## Scenario
 It's been a few months since the first 6 Martians arrived on the planet, to live and work in the 4 modules that were delivered to Mars autonomously, 6 Months ago. Martian1 woke up in one of the 2 residential modules, opposite the bed is a generic display panel showing a customized array of graphs and many light-coloured rectangles. Relieved that none of the panel graphics are red, Martian1 heads off to the common module to grab a morning coffee with the other early risers. 
@@ -13,13 +13,13 @@ Martian2 then notices a dirty coffee cup in washing up bowl, it looks like someo
 Martian2 is wondering why Martian4 is in there, so clicks the grafana icon to change the view to see the module 4 readouts. Its obvious from the graphics that there is an orange status on the food crop irrigation flow sensors. The pump readouts are trending OK so nothing too serious, probably a blocked pipe again.
 
 ## Scope
-Give some thought to how the sensors are networked, which wired and wireless technologies?
+Give some thought to how the sensors are networked, which wired and wireless technologies?  
 And for the love of hardware... 
 * consider options for reasonably low tech (I.e. easy to repair), low power consumption, cheap, reliable, mass produced sensors 
 * mass produced (hobby/industrial) compute boards for sensor data gathering
 
 ## Early project goals
-project will integrate a grafana and time series DB (maybe 2 diff DB's Influx & Prometheus) into containers/PC/VM
-And project also designs the different grafana dashboards with info & alarms for: 
- plant(machines) - their readiness & location
- habitat - human life support environment, health & location
+project will integrate a grafana and time series DB (maybe 2 diff DB's Influx & Prometheus) into containers/PC/VM  
+And project also designs the different grafana dashboards with info & alarms for:  
+* plant(machines) - their readiness & location  
+* habitat - human life support environment, health & location  
