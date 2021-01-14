@@ -13,8 +13,13 @@ Martian2 then notices a dirty coffee cup in washing up bowl, it looks like someo
 Martian2 is wondering why Martian4 is in there, so clicks the grafana icon to change the view to see the module 4 readouts. Its obvious from the graphics that there is an orange status on the food crop irrigation flow sensors. The pump readouts are trending OK so nothing too serious, probably a blocked pipe again.
 
 ## Scope
-Plan various dummy(scripted) measurement and location data from machines, environment sensors and location sensors, to be streamed into a time series database (i.e. influx and or Prometheus)  
-Plan dashboards that aggregate the database data into context/areas/subjects/locations of interest
+Plan various dummy(scripted) measurement and location data from
+* machines
+* environment sensors 
+* location sensors  
+
+To be streamed into a time series database (i.e. influx and or Prometheus)  
+Plan dashboards that aggregate the database data into context/areas/subjects/locations of interest  
 The dashboards should also be capable of summarizing equipment status (for example with colour coding) and alarm generation  
 
 Maybe also give some thought to how the sensors are networked, which wired and wireless technologies?  
@@ -23,7 +28,7 @@ And for the love of hardware...
 * mass produced (hobby/industrial) compute boards for sensor data gathering
 
 ## Early project goals
-Integrate a grafana and time series DB (maybe 2 diff DB's Influx & Prometheus) into containers/PC/VM  
-And project also designs the different grafana dashboards with info & alarms for:  
+Integrate a grafana and time series DB (maybe two different DB's Influx & Prometheus) into containers/PC/VM  
+Design different grafana dashboards with info & alarms for:  
 * plant(machines) - their readiness & location  
 * habitat - human life support environment, health & location  
